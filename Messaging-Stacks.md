@@ -20,28 +20,13 @@ Similar to the TCP/IP stack, this "messaging stack" consists of several layers:
 
 # Classification
 
-## Serialization Libraries
-
-Following is a list of libraries that provide serialization APIs over an arbitrary Transport. Some of the libraries also provide other functionalities, and are also listed in other sections.
-
-* Google Protocol Buffers
-* MessagePack
-* TBD
-
-## Networking and Transport
-
-Following is a list of libraries that provide networking APIs.
-
-* zeromq
-* nanomsg (successor of zeromq)
-* TBD
-
-## RPC
-
-The following libraries provide an RPC API on top of their own serialization, networking, and transport layers:
-
-* Apache Thrift
-* Google Protocol Buffers
-* gRPC
-* DBus
-* TBD
+| Library     | Transport | Networking | Serialization | RPC |
+|-------------|:---------:|:----------:|:-------------:|:---:|
+| protobuf    |           |     Yes    |      Yes      | Yes |
+| Thrift      |    Yes    |     Yes    |      Yes      | Yes |
+| MessagePack |           |            |      Yes      |     |
+| zeromq      |    Yes    |     Yes    |               |     |
+| nanomsg     |    Yes    |     Yes    |               |     |
+| gRPC        |    Yes    |     Yes    |      Yes      | Yes |
+| DBus        |    Yes    |     Yes    |      Yes      | Yes |
+| MQTT        |           |     Yes    |      Yes      |     |
